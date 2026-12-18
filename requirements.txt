@@ -1,0 +1,6 @@
+streamlit
+scikit-learn
+pypdf
+numpy
+pandas
+requests
